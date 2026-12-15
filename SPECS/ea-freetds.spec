@@ -9,7 +9,7 @@
 
 Name: ea-freetds
 Summary: Implementation of the TDS (Tabular DataStream) protocol
-Version: 1.6.2
+Version: 1.6.3
 # Doing release_prefix this way for Release allows for OBS-proof versioning, See EA-4544 for more details
 %define release_prefix 1
 Release: %{release_prefix}%{?dist}.cpanel
@@ -180,6 +180,9 @@ rm -rf $RPM_BUILD_ROOT
 
 
 %changelog
+* Fri Dec 11 2026 EA4 Update Bot <cory.mcintire@webpros.com> - 1.6.3-1
+- EA-13700: Update ea-freetds from v1.6.2 to v1.6.3
+
 * Wed Dec 09 2026 EA4 Update Bot <cory.mcintire@webpros.com> - 1.6.2-1
 - EA-13689: Update ea-freetds from v1.5.9 to v1.6.2
 
